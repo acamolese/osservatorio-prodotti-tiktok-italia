@@ -1,0 +1,186 @@
+{
+  "fonte": "https://vistosutiktok.it/osservatorio/",
+  "licenza": "CC BY 4.0 — citare «VistoSuTikTok.it» con link alla fonte",
+  "aggiornato": "2026-07-11",
+  "sintesi": {
+    "prodottiVerificati": 19,
+    "votoMedio": 7.2,
+    "promossi": 19,
+    "percentualePromossi": 100,
+    "prezzoMedioEuro": 65.14,
+    "scontoBarratoMedioPercento": null
+  },
+  "prodotti": [
+    {
+      "prodotto": "ToolBox",
+      "categoria": "casa",
+      "voto": 7.7,
+      "verdetto": "Copre il 90% dei lavori di casa e costa meno dei pezzi comprati singolarmente: la scelta giusta per avere l'attrezzo pronto, ordinato in una valigetta sola.",
+      "prezzoEuro": 89.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/cassetta-attrezzi/"
+    },
+    {
+      "prodotto": "SwimShader",
+      "categoria": "moda",
+      "voto": 7.2,
+      "verdetto": "L'effetto cambia-colore è reale, si ripete a ogni tuffo e diverte davvero: con il risciacquo in acqua dolce e i lavaggi a freddo la magia dura ben oltre la prima estate.",
+      "prezzoEuro": 59.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/costume-cambia-colore/"
+    },
+    {
+      "prodotto": "Barba Plus",
+      "categoria": "bellezza",
+      "voto": 6.2,
+      "verdetto": "Vale il prezzo quando la barba c'è ma è spenta, rada o ispida: cura la pelle e in poche settimane il pelo appare più corposo e uniforme. Il perimetro è la barba che hai, non una nuova.",
+      "prezzoEuro": 29.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/lozione-crescita-barba/"
+    },
+    {
+      "prodotto": "XPower Addome",
+      "categoria": "benessere",
+      "voto": 6.4,
+      "verdetto": "Sul tono muscolare funziona davvero, con sessioni brevi e regolari: vale il prezzo per chi lo usa come complemento comodo ad alimentazione e movimento.",
+      "prezzoEuro": 59.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/elettrostimolatore-addominali/"
+    },
+    {
+      "prodotto": "Gazebo da Giardino",
+      "categoria": "casa",
+      "voto": 7.5,
+      "verdetto": "Mantiene la promessa se cerchi ombra rapida e stagionale: si apre in pochi minuti, il telo impermeabile anti-UV regge sole e acquazzoni, e con vento forte basta chiuderlo come ogni pieghevole.",
+      "prezzoEuro": 129,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/gazebo-pieghevole/"
+    },
+    {
+      "prodotto": "BellyFree Woman 2.0",
+      "categoria": "moda",
+      "voto": 6.8,
+      "verdetto": "Fa esattamente quello per cui la si compra: ventre liscio e punto vita definito sotto l'abito, dal primo minuto. Basta ordinare la propria taglia.",
+      "prezzoEuro": 49.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/guaina-modellante/"
+    },
+    {
+      "prodotto": "Floreal Jeans",
+      "categoria": "moda",
+      "voto": 7.3,
+      "verdetto": "Ricamo cucito, non stampato, e taglio a zampa a vita alta che veste bene molte fisicità: valgono il prezzo se ordini la taglia dalla tabella misure.",
+      "prezzoEuro": 69.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/jeans-ricamati-fiori/"
+    },
+    {
+      "prodotto": "xPower Sportwear",
+      "categoria": "benessere",
+      "voto": 6.1,
+      "verdetto": "Vale il prezzo se la cerchi per compressione, calore sui muscoli e sudorazione abbondante: il peso perso subito è acqua, non grasso, ma la sensazione di allenamento intenso è reale.",
+      "prezzoEuro": 59.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/maglia-sauna/"
+    },
+    {
+      "prodotto": "Laser Autolivellante 360",
+      "categoria": "casa",
+      "voto": 7.8,
+      "verdetto": "Raggio verde, linee a 360 gradi e autolivellamento reale: a questo prezzo si ripaga già alla prima ristrutturazione. Per il cantiere quotidiano servono i marchi con calibrazione certificata.",
+      "prezzoEuro": 139.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/livella-laser-360/"
+    },
+    {
+      "prodotto": "CineScreen",
+      "categoria": "gadget",
+      "voto": 7,
+      "verdetto": "Con le luci spente dà una diagonale che a questo prezzo nessuna TV avvicina: vale l'acquisto se lo vuoi per le serate film, non come televisore acceso a tutte le ore del giorno.",
+      "prezzoEuro": 49.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/mini-proiettore-portatile/"
+    },
+    {
+      "prodotto": "Mini Keyboard",
+      "categoria": "gadget",
+      "voto": 7.7,
+      "verdetto": "Scrivere ricerche e password in TV torna un gesto da secondi e il touchpad arriva dove il telecomando non arriva: l'unica verifica prima dell'ordine è avere una porta USB libera.",
+      "prezzoEuro": 39.9,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/mini-tastiera-wireless/"
+    },
+    {
+      "prodotto": "Sunny Style",
+      "categoria": "moda",
+      "voto": 7.2,
+      "verdetto": "Valgono il prezzo se cerchi il trend della stagione con protezione vera: il design regge il confronto con le vetrine e la marcatura UV400 c'è, dove conta davvero per gli occhi.",
+      "prezzoEuro": 39.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/occhiali-da-sole-donna/"
+    },
+    {
+      "prodotto": "OnePower Sunglasses",
+      "categoria": "gadget",
+      "voto": 7.4,
+      "verdetto": "Valgono il prezzo se guidi, pedali o peschi con il sole alto: la polarizzazione spegne davvero i riflessi e il set di lenti copre ogni luce della giornata.",
+      "prezzoEuro": 59.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/occhiali-polarizzati/"
+    },
+    {
+      "prodotto": "Perfect Wig",
+      "categoria": "bellezza",
+      "voto": 7.5,
+      "verdetto": "L'attaccatura in pizzo regge lo sguardo ravvicinato: ottima per cambiare look o coprire un diradamento, se le dedichi dieci minuti la prima volta.",
+      "prezzoEuro": 59.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/parrucca-lace-front/"
+    },
+    {
+      "prodotto": "EasyPushUP",
+      "categoria": "moda",
+      "voto": 6.9,
+      "verdetto": "Sotto l'abito che il reggiseno vieta fa quello che nessun altro capo può: invisibile, con la scollatura che decidi tu. Tiene una serata intera quando si applica su pelle pulita e asciutta.",
+      "prezzoEuro": 39.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/reggiseno-adesivo/"
+    },
+    {
+      "prodotto": "Fresh Parking",
+      "categoria": "gadget",
+      "voto": 7.6,
+      "verdetto": "Vale il prezzo se parcheggi all'aperto d'estate: in pochi secondi mette al riparo cruscotto e volante, l'auto torna subito utilizzabile e gli interni invecchiano molto più lentamente.",
+      "prezzoEuro": 59,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/parasole-auto-ombrello/"
+    },
+    {
+      "prodotto": "Sport Bra",
+      "categoria": "moda",
+      "voto": 7.4,
+      "verdetto": "Comfort da seconda pelle e sostegno reale fino al medio impatto: perfetto in palestra, a yoga e nel quotidiano. Per la corsa intensa con coppa abbondante serve un modello ad alto impatto.",
+      "prezzoEuro": 49.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/reggiseno-sportivo/"
+    },
+    {
+      "prodotto": "C10XPOWER",
+      "categoria": "gadget",
+      "voto": 7.1,
+      "verdetto": "A 69,99 € fa bene le cose che usi ogni giorno: chiamate dal polso, notifiche, passi e battito. Vale l'acquisto se cerchi comodità quotidiana, non i dati di un orologio da allenamento.",
+      "prezzoEuro": 69.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/smartwatch-economico/"
+    },
+    {
+      "prodotto": "Spremiagrumi Portatile",
+      "categoria": "cucina",
+      "voto": 7.5,
+      "verdetto": "Fa la spremuta ovunque, senza fili, e si lava in un minuto: vale i soldi se la vuoi fresca sul momento, per una o due persone, non per la brocca della colazione di famiglia.",
+      "prezzoEuro": 79.99,
+      "prezzoListinoEuro": null,
+      "recensione": "https://vistosutiktok.it/recensioni/spremiagrumi-portatile/"
+    }
+  ]
+}
